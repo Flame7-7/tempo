@@ -1,0 +1,16 @@
+:root { color-scheme: dark; font: 16px/1.5 system-ui, sans-serif; background: #111827; color: #eef2ff; }
+body { margin: 0; }
+main { max-width: 880px; margin: 2rem auto; padding: 0 1rem; }
+h1 { margin-top: 0; }
+h2 { font-size: 1rem; margin: 0 0 0.75rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 1rem; }
+section { border: 1px solid #38445b; background: #1d293e; border-radius: 0.75rem; padding: 1rem; }
+output { font-family: monospace; color: #bef264; }
+button { padding: 0.4rem 0.65rem; margin: 0.25rem 0.5rem 0.25rem 0; font: inherit; }
+canvas, video { display: block; max-width: 100%; background: #0b1220; border-radius: 0.4rem; }
+.track { height: 24px; background: #0b1220; border-radius: 1rem; overflow: hidden; }
+.track > div { width: 24px; height: 24px; border-radius: 50%; background: #a3e635; }
+#animated { animation: travel 2s linear infinite alternate; }
+#transitioning { transition: transform 4s linear; background: #60a5fa; }
+#transitioning.moving { transform: translateX(220px); }
+@keyframes travel { to { transform: translateX(220px); } }

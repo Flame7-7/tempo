@@ -1,0 +1,37 @@
+{
+  "manifest_version": 3,
+  "name": "Tempo",
+  "description": "Slow down, pause, and step through time on web pages.",
+  "version": "0.1.0",
+  "minimum_chrome_version": "121",
+  "permissions": ["storage", "activeTab"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "Tempo", "default_popup": "popup.html" },
+  "commands": {
+    "toggle-pause": { "description": "Toggle pause", "suggested_key": { "default": "Alt+Shift+P" } },
+    "step-frame": { "description": "Step one frame", "suggested_key": { "default": "Alt+Shift+Period" } },
+    "slower": { "description": "Slow down", "suggested_key": { "default": "Alt+Shift+Down" } },
+    "faster": { "description": "Speed up", "suggested_key": { "default": "Alt+Shift+Up" } },
+    "reset-speed": { "description": "Reset to 1×" }
+  },
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*", "file:///*"],
+      "js": ["inject.js"],
+      "world": "MAIN",
+      "run_at": "document_start",
+      "all_frames": true,
+      "match_about_blank": true,
+      "match_origin_as_fallback": true
+    },
+    {
+      "matches": ["http://*/*", "https://*/*", "file:///*"],
+      "js": ["content.js"],
+      "world": "ISOLATED",
+      "run_at": "document_start",
+      "all_frames": true,
+      "match_about_blank": true,
+      "match_origin_as_fallback": true
+    }
+  ]
+}

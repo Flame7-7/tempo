@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tempo test pages</title>
+  <link rel="stylesheet" href="./fixtures.css">
+</head>
+<body>
+  <main>
+    <h1>Tempo test pages</h1>
+    <div class="grid">
+      <section><h2>Interval counter</h2><output id="counter">0</output><p>One tick every 100 virtual milliseconds.</p></section>
+      <section><h2>Canvas animation</h2><canvas id="ball" width="320" height="100" aria-label="Bouncing ball"></canvas></section>
+      <section><h2>Timeout race</h2><button id="start-race">Start race</button><output id="race" aria-live="polite">Ready</output></section>
+      <section><h2>CSS animation and transition</h2><div class="track"><div id="animated"></div></div><button id="transition">Start transition</button><div class="track"><div id="transitioning"></div></div></section>
+      <section><h2>Video</h2><video id="video" muted loop controls playsinline preload="metadata" src="./sample.webm"></video></section>
+      <section><h2>Dedicated workers</h2><p>Classic <output id="worker">0</output></p><p>Module <output id="module-worker">0</output></p></section>
+      <section><h2>Same-origin iframe</h2><iframe title="Same-origin interval counter" src="./frame.html"></iframe></section>
+    </div>
+  </main>
+  <script type="module" src="./fixtures.js"></script>
+</body>
+</html>

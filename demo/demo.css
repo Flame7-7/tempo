@@ -1,0 +1,24 @@
+:root {
+  color-scheme: dark;
+  background: #101916;
+  color: #edf5ed;
+  font: 16px/1.5 system-ui, sans-serif;
+}
+body { margin: 0; }
+main { max-width: 920px; margin: clamp(2rem, 7vw, 6rem) auto; padding: 0 1.25rem; }
+header { margin-bottom: 2.5rem; }
+h1 { font-size: clamp(3.2rem, 9vw, 6.3rem); letter-spacing: -0.085em; line-height: 1; margin: 0; }
+p { color: #b4c9bc; max-width: 31rem; }
+.comparison { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 1rem; margin-bottom: 1.6rem; }
+section { border: 1px solid #3c5349; background: #1a2722; border-radius: 14px; padding: 0.9rem; }
+h2 { font-size: 1rem; font-weight: 650; margin: 0 0 0.75rem; display: flex; justify-content: space-between; }
+h2 span { color: #a9dcb8; }
+iframe { display: block; width: 100%; height: 203px; border: 0; border-radius: 8px; background: #101916; }
+a { color: #a8eabe; text-underline-offset: 4px; }
+.scene { padding: 0.75rem; box-sizing: border-box; overflow: hidden; }
+.track { position: relative; height: 28px; border: 1px solid #3c5349; border-radius: 999px; }
+.orb { position: absolute; width: 18px; height: 18px; top: 5px; left: 6px; background: #afebc5; border-radius: 50%; animation: travel 1.8s ease-in-out infinite alternate; }
+@keyframes travel { to { left: calc(100% - 24px); } }
+canvas { width: 100%; height: 105px; margin-top: 0.65rem; display: block; border-radius: 7px; background: #192923; }
+.metrics { display: flex; justify-content: space-between; padding-top: 0.5rem; color: #b4c9bc; font-size: 0.85rem; }
+output { color: #afebc5; font-family: monospace; }

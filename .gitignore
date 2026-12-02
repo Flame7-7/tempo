@@ -1,0 +1,8 @@
+node_modules/
+.playwright-browsers/
+dist/
+release/
+playwright-report/
+test-results/
+coverage/
+*.tsbuildinfo

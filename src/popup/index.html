@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tempo</title>
+  <link rel="stylesheet" href="./popup.css">
+</head>
+<body>
+  <main>
+    <header><h1>Tempo</h1><output id="current" for="speed">1×</output></header>
+    <fieldset id="controls" disabled aria-describedby="notice">
+      <label class="range-label" for="speed">Playback speed</label>
+      <input id="speed" type="range" min="0" max="4" step="0.05" value="1">
+      <div id="presets" class="presets" role="group" aria-label="Speed presets"></div>
+      <div class="transport">
+        <button id="pause" type="button">Pause</button>
+        <button id="step" type="button" disabled title="Shift-click to step one second">Step</button>
+      </div>
+      <label class="row" for="step-size">Step size <span><input id="step-size" type="number" min="1" max="1000" step="any" value="16.67"> ms</span></label>
+      <label class="row" for="scope">Apply to
+        <select id="scope"><option value="tab">This tab</option><option value="origin">This origin</option></select>
+      </label>
+      <label class="row" for="hud">On-page HUD <input id="hud" type="checkbox"></label>
+    </fieldset>
+    <p id="notice" role="status"></p>
+  </main>
+  <script src="./popup.js"></script>
+</body>
+</html>
