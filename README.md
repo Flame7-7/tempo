@@ -2,9 +2,9 @@
 
 Tempo is an MIT-licensed Chrome and Chromium extension for slowing down, pausing, and stepping through page time. Use it to inspect an animation, reproduce a UI race, or watch a game loop advance one frame at a time.
 
-The project guide covers setup, the clock and scheduler, browser compatibility, and the development workflow. [Tempo Project Guide (Word)](docs/Tempo%20Project%20Guide.docx)
+![The same scene running at 1× alongside Tempo at quarter speed, paused, and advancing one frame at a time.](docs/tempo-demo.gif)
 
-> Hero GIF placeholder · A recording of the side-by-side demo will go here.
+The project guide covers setup, the clock and scheduler, browser compatibility, and the development workflow. [Tempo Project Guide (Word)](docs/Tempo%20Project%20Guide.docx)
 
 ## Install unpacked
 
